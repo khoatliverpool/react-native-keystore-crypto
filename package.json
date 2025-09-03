@@ -1,0 +1,43 @@
+{
+  "name": "react-native-keystore-crypto",
+  "version": "0.1.0",
+  "description": "RSA OAEP decrypt via Android Keystore / iOS Keychain + biometric gating for React Native",
+  "main": "lib/commonjs/index",
+  "module": "lib/module/index",
+  "types": "lib/typescript/src/index.d.ts",
+  "react-native": "src/index",
+  "keywords": [
+    "react-native",
+    "keystore",
+    "keychain",
+    "rsa",
+    "oaep",
+    "biometric",
+    "secure",
+    "crypto"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/yourname/react-native-keystore-crypto",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourname/react-native-keystore-crypto.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourname/react-native-keystore-crypto/issues"
+  },
+  "scripts": {
+    "prepare": "bob build",
+    "clean": "bob clean",
+    "build": "bob build",
+    "example": "echo 'Use create-react-native-library example app for full template'"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@react-native-community/bob": "^0.20.0",
+    "typescript": "^5.4.0"
+  }
+}
