@@ -69,4 +69,3 @@ export async function provisionAndStoreSecret(ciphertextB64FromServer: string) {
 
 ## License
 MIT
-"# react-native-keystore-crypto" 
